@@ -7,7 +7,7 @@ public class Main {
         int a = 5;
         int b = 10;
         int sum = add(a, b);
-        System.out.println("Sum: " + sum);
+        System.out.printf("Sum: %d", sum);
     }
 
     public static int add(int a, int b) {
